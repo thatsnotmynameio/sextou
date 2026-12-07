@@ -15,18 +15,18 @@
     "test:mutation": "stryker run"
   },
   "dependencies": {
-    "@tursodatabase/database": "0.8.3",
-    "drizzle-orm": "1.0.0-rc.5",
+    "@tursodatabase/database": "0.8.4",
+    "drizzle-orm": "1.0.0-rc.6",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@stryker-mutator/core": "10.1.1",
     "@stryker-mutator/vitest-runner": "10.1.1",
-    "@types/node": "^26.6.5",
-    "@vitest/coverage-v8": "^5.0.5",
-    "drizzle-kit": "1.0.0-rc.5",
+    "@types/node": "^26.6.11",
+    "@vitest/coverage-v8": "^5.1.2",
+    "drizzle-kit": "1.0.0-rc.6",
     "pino": "^10.4.0",
     "typescript": "^7.0.2",
-    "vitest": "^5.0.5"
+    "vitest": "^5.1.2"
   }
 }
